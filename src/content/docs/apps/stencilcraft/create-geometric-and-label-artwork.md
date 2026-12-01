@@ -60,6 +60,8 @@ Save, close and reopen your project. Verify that the individual shapes remain se
 
 ## Exercise 2: Fresh Herbs label
 
+Choose **File › New** to start a separate blank document, then use **File › Save As** to give the new project its own name, such as `fresh-herbs.stencilcraft`. Keep the rosette project unchanged.
+
 ![StencilCraft displaying the original Fresh Herbs label, with cream lettering, gold borders, a forest-green base and sage-green decorative leaves.](/assets/uploads/stencilcraft/fresh-herbs-label.png)
 
 ### 1. Draw the label face
