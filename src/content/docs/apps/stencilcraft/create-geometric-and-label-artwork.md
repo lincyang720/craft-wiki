@@ -24,7 +24,7 @@ Use the mouse wheel or the canvas zoom control to see the whole composition when
 
 ## Exercise 1: Art Deco rosette
 
-![StencilCraft displaying the original teal, jade, ivory and gold rosette, with repeated petals around a circular centre and the four colour layers visible.](/assets/uploads/stencilcraft/art-deco-rosette.png)
+![StencilCraft displaying the original teal, jade, ivory and gold rosette, with repeated petals around a circular centre.](/assets/uploads/stencilcraft/art-deco-rosette.png)
 
 ### 1. Establish the centre and background
 
@@ -52,7 +52,7 @@ Resist adding more decoration until the main design is readable at a small zoom 
 
 ### 4. Organise and refine
 
-Group related shapes or organise them into colour layers. The example uses four layers: deep teal, gold, ivory and jade. Use the layer visibility controls to inspect each part of the design independently. Turn all layers back on before saving.
+In the **Geometry** panel, select related shapes and use **Group selected** to keep the design organised. For example, group shapes by the four colours: deep teal, gold, ivory and jade. Expand a group to select an individual shape or select the group itself to select its members. Collapsing a group only changes the tree display; it does not hide the artwork. Keep the visual fill colours on the shapes themselves.
 
 Save, close and reopen your project. Verify that the individual shapes remain selectable and that the colours and arrangement are unchanged.
 
@@ -89,7 +89,7 @@ Keep the text editable so you can change the label later. If the words are too c
 
 ### 4. Finish and save
 
-Organise the base, border, lettering and leaves into separate layers. Check the result at reduced zoom: the label should read clearly, the two clusters should balance each other, and the outer border should not be obscured.
+Use the **Geometry** panel to group related pieces: the base, borders, lettering and leaves. Check the result at reduced zoom: the label should read clearly, the two clusters should balance each other, and the outer border should not be obscured.
 
 Save and reopen the project. Select the lettering again and verify you can still edit the text.
 
@@ -101,7 +101,7 @@ Before sharing your native project or a visual preview, check:
 
 - Every object is intentional and the composition fits inside the page.
 - The shape edges, spacing and colour contrast remain readable at different zoom levels.
-- The layers are named clearly and the wanted artwork is visible.
+- Related objects are grouped clearly and the wanted artwork is visible.
 - The saved project reopens correctly and text remains editable.
 
 Try applying the same techniques to a geometric badge, botanical illustration or personalized label. Changing the palette and repeating different shapes can produce a completely different design with the same tools.
@@ -110,4 +110,4 @@ These tutorials cover editable artwork and visual composition only. The screensh
 
 ## Image credits
 
-Both screenshots are original StencilCraft contributor artwork from the [Made in StencilCraft gallery](https://github.com/storytold/stencilcraft#made-in-stencilcraft), licensed MIT OR Apache-2.0 as documented in the project's [asset attribution](https://github.com/storytold/stencilcraft/blob/main/ASSETS.md). They show the original saved and reopened projects, not simulated interface images.
+Both screenshots are original StencilCraft contributor artwork from the [Made in StencilCraft gallery](https://github.com/storytold/stencilcraft#made-in-stencilcraft), licensed MIT OR Apache-2.0 as documented in the project's [asset attribution](https://github.com/storytold/stencilcraft/blob/main/ASSETS.md). They show the original saved and reopened projects, not simulated interface images. The screenshots predate the Geometry panel update; current builds organise groups and individual shapes in Geometry rather than the old Layers and Objects sections.
