@@ -52,7 +52,7 @@ Resist adding more decoration until the main design is readable at a small zoom 
 
 ### 4. Organise and refine
 
-In the **Geometry** panel, select related shapes and use **Group selected** to keep the design organised. For example, group shapes by the four colours: deep teal, gold, ivory and jade. Expand a group to select an individual shape or select the group itself to select its members. Collapsing a group only changes the tree display; it does not hide the artwork. Keep the visual fill colours on the shapes themselves.
+In the **Geometry** panel, select related shapes and use **Group selection** to keep the design organised. For example, group shapes by the four colours: deep teal, gold, ivory and jade. Expand a group to select an individual shape or select the group itself to select its members. Collapsing a group only changes the tree display; it does not hide the artwork. Keep the visual fill colours on the shapes themselves.
 
 Save, close and reopen your project. Verify that the individual shapes remain selectable and that the colours and arrangement are unchanged.
 
