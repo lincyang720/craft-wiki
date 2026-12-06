@@ -3,6 +3,11 @@ title: Draw and edit paths
 description: Draw straight and curved paths with the Pen, Curvature and Pencil tools, then reshape them with Direct Selection and the Object → Path commands.
 sidebar:
   order: 12
+type: guide
+category: Draw and edit
+subcategory: Paths
+cover: /assets/uploads/vectorcraft/path-anatomy.webp
+summary: Draw with the Pen, Curvature and Pencil tools, then edit the anchor points.
 parent: workflows
 ---
 
@@ -301,6 +306,10 @@ If a pen does nothing on Linux, see [Troubleshooting](/apps/vectorcraft/troubles
 - [Draw and transform shapes](/apps/vectorcraft/draw-and-transform-shapes/)
 - [Reshape with the warp tools](/apps/vectorcraft/reshape-with-warp-tools/)
 - [Cut, join and refine paths](/apps/vectorcraft/cut-join-and-refine-paths/)
+- [Set path direction and fill rule](/apps/vectorcraft/set-path-direction-and-fill-rule/)
+- [Sketch and ink a drawing](/apps/vectorcraft/sketch-and-ink-a-drawing/)
+- [Draw behind and inside objects](/apps/vectorcraft/draw-behind-and-inside/)
+- [Expand objects into paths](/apps/vectorcraft/expand-objects-into-paths/)
 - [Fill, stroke and color](/apps/vectorcraft/fill-stroke-and-color/)
 - [Combine and cut shapes](/apps/vectorcraft/combine-and-cut-shapes/)
 - [Paint with brushes and variable widths](/apps/vectorcraft/paint-with-brushes/)

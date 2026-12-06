@@ -41,7 +41,7 @@ Your workbooks stay on your computer.
 
 ## What you need
 
-Windows 10 or later (64-bit or 32-bit), Windows 11 on ARM, macOS 11 or later (Apple silicon or Intel), Linux, or FreeBSD.
+Windows 10 or later (64-bit or 32-bit), Windows 11 on ARM, macOS 11 or later (Apple silicon or Intel), Linux, or FreeBSD 15.1 or later.
 
 ## Guides
 

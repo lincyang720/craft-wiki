@@ -3,6 +3,11 @@ title: Use the built-in plug-ins
 description: Find the plug-ins under Object → Plug-ins, and use Arrange Tools, Artwork Cleanup, Color Effects, Compound Shapes, Document Tools and the 3D Box tool.
 sidebar:
   order: 22.9
+type: guide
+category: Customize and extend
+subcategory: Plug-ins
+cover: /assets/uploads/vectorcraft/health-check.webp
+summary: Arrange, clean up and recolor art with the plug-ins that come with VectorCraft.
 parent: workflows
 ---
 
@@ -33,10 +38,10 @@ The plug-in tools (3D Box, Contour, Enclosing Lasso, Smart Pen and the Path Prec
 
 Below the built-in submenus, **Object → Plug-ins** lists the filter plug-ins you have installed, or **No filter plug-ins installed** when there are none, then two commands:
 
-- **Install Plug-in…** installs a plug-in from a `.wasm` file.
-- **Reload Plug-ins** installs every `.wasm` file in the **Additional Plug-ins Folder** again.
+- **Install Plug-in…** installs a plug-in from a `.wasm` file. See [Install a plug-in](/apps/vectorcraft/install-and-manage-plug-ins/#install-a-plug-in).
+- **Reload Plug-ins** installs every `.wasm` file in the **Additional Plug-ins Folder** again. See [Install every plug-in in a folder](/apps/vectorcraft/install-and-manage-plug-ins/#install-every-plug-in-in-a-folder).
 
-To install all the plug-ins that a folder holds, set **Additional Plug-ins Folder** under **Plug-ins & Scratch Disks** in **Edit → Preferences…** (**VectorCraft → Settings → Plug-ins & Scratch Disks…** on macOS). When you install a plug-in that adds a live effect, VectorCraft adds **Effect → Plug-ins** and lists the effect there. To run commands from scripts and other programs instead, see [Automate VectorCraft](/apps/vectorcraft/automate-vectorcraft/).
+To install all the plug-ins that a folder holds, set **Additional Plug-ins Folder** under **Plug-ins & Scratch Disks** in **Edit → Preferences…** (**VectorCraft → Settings → Plug-ins & Scratch Disks…** on macOS). When you install a plug-in that adds a live effect, VectorCraft adds **Effect → Plug-ins** and lists the effect there. [Install and manage plug-ins](/apps/vectorcraft/install-and-manage-plug-ins/) covers the plug-ins you install yourself: what each one adds, how to run it, and how to start VectorCraft without them in Safe Mode. To run commands from scripts and other programs instead, see [Automate VectorCraft](/apps/vectorcraft/automate-vectorcraft/).
 
 ## Arrange objects
 
@@ -253,10 +258,10 @@ While the tool is active, the Control bar (**Window → Control**) shows its set
 | Setting | What it does |
 |---|---|
 | Shape buttons | Switch the tool between **3D Box**, **Rectangle**, **Ellipse**, **Polygon**, **Star** and **Spiral** |
-| **X**, **Y** | Rotate the box around its X and Y axes, from −180° to 180°. Both are 30° by default |
+| **X**, **Y** | Rotate the box around its X and Y axes, from −180° to 180°. When you first use the tool, **X** is 30° and **Y** is 35° |
 | **Angle** | Rotates the box in the plane of the page, from −180° to 180°. The default is 0° |
-| **Link** buttons | Project the axis beside each button in parallel instead of in perspective while the button is on. By default only the button beside **Y** is on |
-| **Reset** | Returns the angles and the Link buttons to their defaults |
+| **Link** buttons | Project the axis beside each button in parallel instead of in perspective while the button is on. When you first use the tool, all three buttons are on |
+| **Reset** | Sets **X** and **Y** to 30° and **Angle** to 0°, and turns on only the **Link** button beside **Y** |
 
 With a box selected, the Control bar shows that box's values, and changing them changes the box.
 
@@ -276,6 +281,7 @@ With a box selected, the Control bar shows that box's values, and changing them 
 ## Related
 
 - [Workflows](/apps/vectorcraft/workflows/)
+- [Install and manage plug-ins](/apps/vectorcraft/install-and-manage-plug-ins/)
 - [Cut, join and refine paths](/apps/vectorcraft/cut-join-and-refine-paths/)
 - [Select artwork](/apps/vectorcraft/select-artwork/)
 - [Work with styles and long text](/apps/vectorcraft/work-with-styles-and-long-text/)

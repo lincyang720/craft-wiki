@@ -1,6 +1,6 @@
 ---
 title: Contact and contribute
-description: How to reach ArtCraft, report a problem with the wiki, or help improve it.
+description: How to reach ArtCraft or contribute to the wiki and the Craft Apps.
 ---
 
 ## Contact
@@ -19,3 +19,7 @@ If a guide is wrong or out of date, email us with the page address and what need
 - **Anyone with a GitHub account** can suggest changes. The editor saves your draft to your own copy of the repository and opens a pull request for ArtCraft to review.
 
 By contributing, you agree to the [Terms of use](/terms/), including the license for contributions.
+
+## Help develop a Craft App
+
+Learn how to choose an issue, set up a project folder, and open your first pull request. [Contribute to the Craft Apps](/contribute/)

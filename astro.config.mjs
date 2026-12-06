@@ -6,9 +6,9 @@ const apps = [
   ['VectorCraft', 'vectorcraft'], ['FilmCraft', 'filmcraft'], ['LightCraft', 'lightcraft'],
   ['PdfCraft', 'pdfcraft'], ['EffectCraft', 'effectcraft'], ['AniCraft', 'anicraft'], ['DesignCraft', 'designcraft'],
   ['FigCraft', 'figcraft'], ['TextureCraft', 'texturecraft'], ['MaterialCraft', 'materialcraft'],
-  ['WordCraft', 'wordcraft'], ['SoundCraft', 'soundcraft'], ['DeckCraft', 'deckcraft'],
+  ['StencilCraft', 'stencilcraft'], ['WordCraft', 'wordcraft'], ['SoundCraft', 'soundcraft'], ['DeckCraft', 'deckcraft'],
   ['CADCraft', 'cadcraft'], ['GridCraft', 'gridcraft'], ['Craft Anything', 'craft-anything'],
-  ['SolidCraft', 'solidcraft'], ['MailCraft', 'mailcraft'],
+  ['SolidCraft', 'solidcraft'], ['MailCraft', 'mailcraft'], ['Connect an AI assistant', 'connect-ai'],
 ];
 
 export default defineConfig({

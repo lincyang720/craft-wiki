@@ -34,7 +34,7 @@ Saving is crash-safe, auto-save keeps earlier versions, and FilmCraft offers to 
 
 ## What you need
 
-- Windows (64-bit, ARM or 32-bit), macOS (Apple silicon or Intel), Linux or FreeBSD.
+- Windows (64-bit, ARM or 32-bit), macOS (Apple silicon or Intel), Linux or FreeBSD 15.1 or later.
 - Or a modern web browser, for the web version.
 
 Hardware decoding is used on macOS and Windows, and for H.264 and HEVC on Linux. Some effects and color grading still run on the processor, so large footage can be slow.

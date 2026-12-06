@@ -35,7 +35,7 @@ Your drawings stay on your computer. CADCraft needs no account.
 
 ## What you need
 
-- Windows (64-bit, ARM or 32-bit), macOS (Apple silicon or Intel), Linux, or FreeBSD.
+- Windows (64-bit, ARM or 32-bit), macOS (Apple silicon or Intel), Linux, or FreeBSD 15.1 or later.
 - Or a modern web browser, for the web version.
 
 ## Guides

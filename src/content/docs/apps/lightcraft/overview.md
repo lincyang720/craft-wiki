@@ -38,7 +38,7 @@ Edits are kept in the library, so your original files are never changed. The lib
 
 ## What you need
 
-- Windows (64-bit, ARM or 32-bit), macOS (Apple silicon or Intel), Linux or FreeBSD.
+- Windows (64-bit, ARM or 32-bit), macOS (Apple silicon or Intel), Linux or FreeBSD 15.1 or later.
 - Or a modern web browser, for the web version.
 
 A graphics card makes editing fast, but LightCraft also runs without one.

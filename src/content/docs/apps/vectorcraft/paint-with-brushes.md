@@ -2,7 +2,12 @@
 title: Paint with brushes and variable widths
 description: Apply calligraphic, scatter, art, pattern and bristle brushes to paths, paint with the Paintbrush and Blob Brush, make and save your own brushes, and change a stroke's width with the Width tool.
 sidebar:
-  order: 12.2
+  order: 13.9
+type: guide
+category: Color and paint
+subcategory: Brushes
+cover: /assets/uploads/vectorcraft/brushes-panel.webp
+summary: Apply brushes to paths and change a stroke's width with the Width tool.
 parent: workflows
 ---
 
@@ -58,7 +63,7 @@ The brush becomes the current brush, which the Paintbrush paints with. To make a
 
 To take the brush off a path and leave a plain stroke, select the path and click **Remove Brush Stroke** at the bottom of the panel, or choose it from the panel menu. To select every path that uses a brush, choose **Select → Object → Brush Strokes**, or **Select → Object → Bristle Brush Strokes** for the paths that use a bristle brush. For more ways to select, see [Select artwork](/apps/vectorcraft/select-artwork/).
 
-A brush stroke takes its color from the stroke color. A scatter, art or pattern brush also uses its Colorization setting, which [Change a brush's options](#change-a-brushs-options) describes. To change the stroke color and weight, see [Fill, stroke and color](/apps/vectorcraft/fill-stroke-and-color/).
+A brush stroke takes its color from the stroke color. A scatter, art or pattern brush also uses its Colorization setting, which [Change a brush's options](#change-a-brushs-options) describes. To change the stroke color and weight, see [Fill, stroke and color](/apps/vectorcraft/fill-stroke-and-color/). To set the stroke's caps, corners, dashes, arrowheads and width profile in the Stroke panel, see [Style strokes with dashes, arrowheads and profiles](/apps/vectorcraft/style-strokes/).
 
 ## Paint with the Paintbrush
 
@@ -160,14 +165,16 @@ To delete brushes, select them in the panel and click **Delete Brush**. When no 
 
 A brush library is a set of brushes that opens in its own panel. Libraries are read-only: to use a brush, you add it to the document's Brushes panel.
 
-![The Brush Libraries Menu open from its button at the bottom left of the Brushes panel, over the dusk garden scene. It lists Art Ribbons, Calligraphic Nibs, Pattern Borders and Scatter Shapes, then Other Library… and Save Brushes…](/assets/uploads/vectorcraft/brush-libraries-menu.webp)
+![The Brush Libraries Menu open above its button at the bottom left of the Brushes panel, over the dusk garden scene. It lists Art Ribbons, Calligraphic Nibs, Pattern Borders, Scatter Shapes, Game Trails and Energy Beams, with the pointer on Energy Beams, then Other Library… and Save Brushes…](/assets/uploads/vectorcraft/brush-libraries-menu.webp)
 
-1. Choose **Window → Brush Libraries**, click **Brush Libraries Menu** at the bottom left of the Brushes panel, or choose **Open Brush Library** from the panel menu, and choose a library. VectorCraft has four: Art Ribbons, Calligraphic Nibs, Pattern Borders and Scatter Shapes.
+1. Choose **Window → Brush Libraries**, click **Brush Libraries Menu** at the bottom left of the Brushes panel, or choose **Open Brush Library** from the panel menu, and choose a library. VectorCraft has six: Art Ribbons, Calligraphic Nibs, Pattern Borders, Scatter Shapes, Game Trails and Energy Beams.
 2. Click a brush in the library panel. The brush is added to the Brushes panel as the current brush, and it is applied to any selected paths.
 
 ![The Art Ribbons library panel docked below the Brushes panel, after its Striped Ribbon brush was clicked with three swirls selected in the dusk garden sky. The swirls now draw as blue striped ribbons, and the added brush is highlighted in the Brushes panel](/assets/uploads/vectorcraft/brush-library-panel.webp)
 
 You can also drag a library brush onto a path to apply it, or onto the Brushes panel to add it. A brush that the document already has is not added twice, and a brush whose name is taken gets a number.
+
+To see each brush's name next to its preview, choose **Large List View** or **Small List View** from the menu at the top right of the library panel.
 
 To use the brushes of another file, choose **Window → Brush Libraries → Other Library…** and open any document that VectorCraft can open. The library stays in the menu until you quit VectorCraft.
 
@@ -182,6 +189,25 @@ To save the document's brushes as a library:
 
 A library is saved as a `.vectorcraft` file that holds the brushes and everything their art uses, such as patterns, symbols and swatches. Libraries saved to User Defined Libraries are listed under **Window → Brush Libraries → User Defined**.
 
+### Paint beams with the Energy Beams library
+
+Game Trails and Energy Beams hold art brushes for motion lines, streaks and beams. Game Trails has Speed Line, Dash Trail, Burst Ray and Zigzag. Energy Beams has four brushes:
+
+| Brush | What it draws along the path |
+|---|---|
+| **Laser Bolt** | A straight beam that is widest in the middle and narrows toward both ends |
+| **Plasma Arc** | A band that bends in one arch |
+| **Charge Wave** | A band that swings through one full wave |
+| **Spark Trail** | A row of short dashes |
+
+Every brush in both libraries uses the **Tints** colorization method, so it draws in the stroke color. To paint beams in several colors, change the stroke color before each stroke.
+
+1. Choose **Window → Brush Libraries → Energy Beams**.
+2. Press **Ctrl+Shift+A** (**Cmd+Shift+A** on macOS) to deselect, then click a brush in the Energy Beams panel. It is added to the Brushes panel and becomes the current brush.
+3. Set the stroke color and weight, press B to choose the Paintbrush, and drag on the canvas.
+
+![A night harbor with a striped lighthouse on a dark point and three beams spreading from its lantern across the starry sky: a cyan Laser Bolt that is widest in the middle, a magenta Plasma Arc that sags in one arch, and a newly painted amber Charge Wave that dips and rises through one full wave and is still selected, with its path shown as a thin blue line. The Paintbrush is the active tool, Properties shows the path with an 8 pt amber stroke, and the Energy Beams panel below the Brushes panel lists Laser Bolt, Plasma Arc, Charge Wave and Spark Trail with Charge Wave highlighted](/assets/uploads/vectorcraft/brushes-energy-beams.webp)
+
 ## Vary a stroke's width with the Width tool
 
 The Width tool makes a stroke wider or narrower at points along its path. It works on any stroke, with or without a brush.
@@ -192,6 +218,8 @@ The Width tool makes a stroke wider or narrower at points along its path. It wor
 4. Release the mouse button.
 
 ![A blue river stroked across teal and navy hills under a coral sky at 130% zoom, with the Width tool dragging a width point out to W: 24.07 pt between two narrower width points. The status bar shows the Width tool's hints for adding, changing, selecting, editing and deleting width points](/assets/uploads/vectorcraft/width-tool.webp)
+
+Between two width points, the width changes along a smooth curve and stays between the widths of those two points. The stroke has no corner at a width point. At a width point that is wider or narrower than both of its neighbors, the width stops growing or shrinking. Where the widths of several width points change by the same amount per unit of length, the width keeps changing at that even rate between them.
 
 To change one side only, hold **Alt** (**Option** on macOS) as you drag. To move a width point along the path, drag its center. To copy it, Alt-drag (Option-drag on macOS) its center. When you drop a width point onto another one, the width changes in a single step at that place.
 
@@ -218,7 +246,7 @@ The Blob Brush paints filled shapes instead of stroked paths. A shape that you p
 2. Press Shift+B to choose the Blob Brush tool.
 3. Drag on the canvas. Press [ to make the tip 1 pt smaller or ] to make it 1 pt larger.
 
-![The Blob Brush part way through a stroke in a cloud study over the dusk sky, painting a curved band out from the side of a lavender cloud. The round tip outline sits under the pointer with an L: 204.28 px readout beside it, and a second lavender cloud floats at the left](/assets/uploads/vectorcraft/blob-brush-painting.webp)
+![The Blob Brush part way through a stroke in a cloud study over the dusk sky. A thin blue outline shows the area being painted as it arcs up and to the left out of the top of a lavender cloud, with the round tip outline under the pointer and an L: 205.75 px readout of the stroke's length](/assets/uploads/vectorcraft/blob-brush-painting.webp)
 
 A new shape merges with the topmost touching path that has the same fill and no stroke, and with the touching paths next to it in the stacking order of the same group or layer. Hold Shift as you drag to keep the stroke on a horizontal or vertical line. Hold **Alt** (**Option** on macOS) as you press to smooth the selected paths instead.
 
@@ -243,7 +271,7 @@ Expanding a brush stroke replaces it with the artwork that the brush draws, as o
 1. Select the paths that have brush strokes.
 2. Click **Expand Brush Strokes** at the bottom of the Brushes panel, or choose it from the panel menu.
 
-![The dusk garden after Expand Brush Strokes on the vine. The vine is now a selected group whose stem, leaves and berries each show their own selection outline, and the Layers panel shows the new group open in Layer 1](/assets/uploads/vectorcraft/expand-brush-strokes.webp)
+![The dusk garden after Expand Brush Strokes on the vine. The vine looks as it did before and is now a selected group with its bounding box, and the Layers panel shows the group open in Layer 1 with a nested group that holds a path for each berry, a path for the stem and a path for each leaf](/assets/uploads/vectorcraft/expand-brush-strokes.webp)
 
 Expand Brush Strokes replaces each path with a group of the brush art. To undo it, press **Ctrl+Z** (**Cmd+Z** on macOS).
 
@@ -256,5 +284,7 @@ An expanded brush stroke no longer follows a path. To change its shape or brush 
 - [Workflows](/apps/vectorcraft/workflows/)
 - [Draw and edit paths](/apps/vectorcraft/draw-and-edit-paths/)
 - [Fill, stroke and color](/apps/vectorcraft/fill-stroke-and-color/)
+- [Style strokes with dashes, arrowheads and profiles](/apps/vectorcraft/style-strokes/)
 - [Select artwork](/apps/vectorcraft/select-artwork/)
 - [Apply effects and appearance](/apps/vectorcraft/apply-effects-and-appearance/)
+- [Organize with layers and symbols](/apps/vectorcraft/organize-with-layers-and-symbols/)

@@ -34,7 +34,7 @@ PhotoCraft works offline. It doesn't need an account.
 
 ## What you need
 
-- Windows (64-bit, ARM or 32-bit), macOS (Apple silicon or Intel), Linux (x86_64, ARM64 or RISC-V) or FreeBSD.
+- Windows (64-bit, ARM or 32-bit), macOS (Apple silicon or Intel), Linux (x86_64, ARM64 or RISC-V) or FreeBSD 15.1 or later.
 - Or a modern web browser, for the web version.
 
 ## Guides

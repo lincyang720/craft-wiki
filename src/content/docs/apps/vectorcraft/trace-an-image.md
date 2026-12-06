@@ -3,6 +3,11 @@ title: Trace an image
 description: Place a raster image in a document and turn it into editable vector paths with Image Trace.
 sidebar:
   order: 19
+type: guide
+category: Images and data
+subcategory: Images
+cover: /assets/uploads/vectorcraft/trace-source.webp
+summary: Turn a placed picture into editable paths with Image Trace.
 parent: workflows
 ---
 
@@ -208,6 +213,7 @@ After Expand, the tracing settings no longer apply to the paths. Change the sett
 - [Workflows](/apps/vectorcraft/workflows/)
 - [Open and save files](/apps/vectorcraft/open-and-save-files/)
 - [Work with placed images](/apps/vectorcraft/work-with-placed-images/)
+- [Check image resolution and color mode](/apps/vectorcraft/check-image-resolution-and-color/)
 - [Organize with layers and symbols](/apps/vectorcraft/organize-with-layers-and-symbols/)
 - [Draw and edit paths](/apps/vectorcraft/draw-and-edit-paths/)
 - [Fill, stroke and color](/apps/vectorcraft/fill-stroke-and-color/)

@@ -29,7 +29,7 @@ PdfCraft opens and saves **PDF** files. When you save over a file, PdfCraft adds
 
 ## What you need
 
-- Windows (64-bit, ARM or 32-bit), macOS (Apple silicon or Intel), Linux, or FreeBSD.
+- Windows (64-bit, ARM or 32-bit), macOS (Apple silicon or Intel), Linux, or FreeBSD 15.1 or later.
 - Or a modern web browser, for the web version.
 
 ## Guides

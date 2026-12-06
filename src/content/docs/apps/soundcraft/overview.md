@@ -35,7 +35,7 @@ Everything runs on your computer. Your sessions stay there.
 
 ## What you need
 
-- Windows (64-bit, ARM or 32-bit), macOS 11 or later (Apple silicon or Intel), Linux or FreeBSD.
+- Windows (64-bit, ARM or 32-bit), macOS 11 or later (Apple silicon or Intel), Linux or FreeBSD 15.1 or later.
 - Or a modern web browser, for the web version.
 
 ## Guides

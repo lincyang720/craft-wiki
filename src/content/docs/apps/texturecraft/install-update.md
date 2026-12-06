@@ -48,6 +48,8 @@ Every format also has an ARM64 build (`aarch64` in place of `x86_64`). There are
 
 ### FreeBSD
 
+FreeBSD 15.1 or later is required. FreeBSD 14.x is not supported.
+
 Download `texturecraft-<ver>-freebsd-x86_64.tar.gz` (or `freebsd-aarch64` for ARM) and unpack it.
 
 ### In a browser

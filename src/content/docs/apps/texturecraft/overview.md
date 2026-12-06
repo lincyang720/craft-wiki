@@ -32,7 +32,7 @@ Textures export as PNG, JPEG, TGA, TIFF, BMP, WebP, EXR or HDR, at 8, 16 or 32 b
 
 ## What you need
 
-- Windows (64-bit, ARM or 32-bit), macOS (Apple silicon or Intel), Linux, or FreeBSD.
+- Windows (64-bit, ARM or 32-bit), macOS (Apple silicon or Intel), Linux, or FreeBSD 15.1 or later.
 - A graphics card that supports Vulkan, Metal or DirectX 12.
 - Or a modern web browser with WebGPU or WebGL2, for the web version.
 

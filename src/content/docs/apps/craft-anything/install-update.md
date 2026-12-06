@@ -59,6 +59,8 @@ For updates through your package manager, add the [ArtCraft Linux repositories](
 
 ### FreeBSD
 
+FreeBSD 15.1 or later is required. FreeBSD 14.x is not supported.
+
 `craft-anything-<ver>-freebsd-x86_64.tar.gz` and `craft-anything-<ver>-freebsd-aarch64.tar.gz`.
 
 ### In a browser

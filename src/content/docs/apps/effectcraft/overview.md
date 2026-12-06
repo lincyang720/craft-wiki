@@ -33,7 +33,7 @@ It exports through the Render Queue, and also as Lottie (.json or .lottie) for t
 
 ## What you need
 
-- Windows (64-bit, ARM or 32-bit), macOS (Apple silicon or Intel), Linux, or FreeBSD.
+- Windows (64-bit, ARM or 32-bit), macOS (Apple silicon or Intel), Linux, or FreeBSD 15.1 or later.
 - A graphics card that supports DirectX 12, Vulkan or Metal is best. Without one, EffectCraft composites on the processor, which is slower.
 - Or a modern web browser, for the web version.
 

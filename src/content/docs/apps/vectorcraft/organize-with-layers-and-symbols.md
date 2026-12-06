@@ -3,6 +3,11 @@ title: Organize with layers and symbols
 description: Keep artwork in layers and sublayers, find objects, lock and hide them, trace over template layers, reuse art as symbols, share symbol libraries and spray symbols.
 sidebar:
   order: 18
+type: guide
+category: Organize
+subcategory: Layers and symbols
+cover: /assets/uploads/vectorcraft/layers-panel.webp
+summary: Keep artwork in layers and sublayers, and reuse it as symbols.
 parent: workflows
 ---
 
@@ -14,6 +19,21 @@ Open the panel with **Window → Layers** (F7). The panel lists layers at the to
 
 ![A harbor poster at sunset with the Layers panel listing three layers named Type, Artwork and Background. The Artwork layer is expanded to show its lighthouse, sea and sun, the lighthouse is selected, and the Background layer is locked](/assets/uploads/vectorcraft/layers-panel.webp)
 
+Each row in the panel has these parts, from left to right:
+
+| Part | What it does |
+|---|---|
+| **Eye** | Click it to hide or show the row. A template layer shows a template mark here instead of the eye, and a layer in outline view shows a hollow eye with a ring around it. |
+| **Lock** | Click it to lock or unlock the row. A locked row shows a lock. |
+| **Color bar** | Shows the color of the layer that holds the row. Set the color in **Layer Options**. |
+| **Disclosure triangle** | Opens or closes the row to show what it holds. Alt-click (Option-click on macOS) the triangle to open or close every row inside it as well. |
+| **Thumbnail** | Shows a small picture of the row's art. Double-click it to open the row's options. |
+| **Name** | Double-click the name to rename the row. The name of a clipping path is underlined, and the name of a masked object has a dashed underline. |
+| **Target circle** | Click it to target the layer, group or object. A double ring marks the targeted item, or the rows of the selected art when nothing is targeted, and a filled circle marks an item that has an appearance or a transparency of its own. See [Apply an appearance to a whole layer](#apply-an-appearance-to-a-whole-layer). |
+| **Selection square** | Click the column at the right end of the row to select the row's art, and Shift-click it to add the art to the selection or take it out. A square in the layer's color shows on a row whose art is selected, and a smaller square shows on a row with selected art inside it. |
+
+A small triangle in the top-right corner of a layer's row marks the current layer.
+
 1. Click **Create New Layer** at the bottom of the panel, or press **Ctrl+L** (**Cmd+L** on macOS). The new layer goes directly above the current layer. Ctrl-click (Cmd-click on macOS) the button to put the new layer above every other layer, or Alt-click (Option-click on macOS) it to set the layer's options first.
 2. Click a layer's row to make it the current layer. New art you draw goes into the current layer.
 3. To add a layer inside another one, click **Create New Sublayer**.
@@ -21,13 +41,82 @@ Open the panel with **Window → Layers** (F7). The panel lists layers at the to
 5. Click the eye column of a row to hide or show it, and click the lock column next to it to lock or unlock it.
 6. To find a selected object in the list, click **Locate Object**. The panel opens the layers around the object and scrolls to its row.
 
-The other buttons at the bottom of the panel are **Delete Selection**, which deletes the highlighted rows with everything in them, and **Make/Release Clipping Mask**. **Make/Release Clipping Mask** makes the top object of the layer clip the rest of the layer, and a second click releases it.
+The other buttons at the bottom of the panel are **Delete Selection**, which deletes the highlighted rows with everything in them, and **Make/Release Clipping Mask**. **Make/Release Clipping Mask** makes the top object of the layer clip the rest of the layer, and a second click releases it. [Clip a whole layer](#clip-a-whole-layer) gives the steps.
 
 :::tip
 Alt-click (Option-click on macOS) a layer's eye to hide every other layer, and Alt-click (Option-click on macOS) its lock to lock every other layer. Ctrl-click (Cmd-click on macOS) the eye to switch that one layer between preview and outline view.
 :::
 
 To send selected art to the current layer from the canvas, choose **Object → Arrange → Send to Current Layer**.
+
+### Guides on layers
+
+Each ruler guide belongs to a layer or sublayer. A guide you drag out of a ruler goes onto the current layer, above that layer's art. The Layers panel lists the layer's guides at the top of the layer, as **&lt;Horizontal Guide&gt;** or **&lt;Vertical Guide&gt;** rows.
+
+- Click a guide's row to select the guide. Shift-click or Ctrl-click (Cmd-click on macOS) a row to add the guide to the selected guides or take it out.
+- To move guides to another layer, drag their rows onto that layer's row or onto a row inside that layer. When the row you drag is selected, every selected guide moves.
+- Hiding a layer hides its guides, and locking a layer locks them, so you cannot select or drag them.
+- Deleting a layer deletes its guides. **Merge Selected** keeps the guides in the merged layer.
+- Guides show on the screen only. They are left out of exports.
+
+To make and move guides, see [Use rulers, guides and grids](/apps/vectorcraft/set-up-documents-and-artboards/#use-rulers-guides-and-grids).
+
+## Show, hide and lock several rows with one drag
+
+You can show, hide, lock or unlock many rows with one drag.
+
+1. Press the mouse button on the eye of the first row you want to change. That row switches between shown and hidden.
+2. Keep the button down and drag down the eye column over the other rows. Each row the pointer passes takes the same state as the first row.
+3. Release the button. The whole drag is one undo step.
+
+Drag down the lock column in the same way to lock or unlock several rows.
+
+Modifier keys change what a click on the eye or the lock does. Each of these clicks is one undo step.
+
+| Click | On the eye | On the lock |
+|---|---|---|
+| Click | Hides or shows the row. | Locks or unlocks the row. |
+| Alt-click (Option-click on macOS) | **Hide Others**: hides every other top-level layer. When every other layer is already hidden, **Show All Layers** shows every layer. | **Lock Others**: locks every other top-level layer. When every other layer is already locked, **Unlock All Layers** unlocks every layer. |
+| Ctrl-click (Cmd-click on macOS) | Switches the layer between preview and outline view. | |
+| Ctrl+Alt-click (Cmd+Option-click on macOS) | **Outline Others**: puts every other top-level layer in outline view and this row's layer in preview. When every other layer is already in outline view, **Preview All Layers** puts every layer in preview. | |
+
+## Apply an appearance to a whole layer
+
+When you target a layer, the appearance, effect and transparency commands change the layer itself instead of each object in it. An effect on the layer then applies to all the art in the layer together.
+
+1. Click the target circle at the right of the layer's row. The circle shows a double ring, the layer becomes the current layer, and the layer's visible, unlocked art is selected, including the art in its sublayers.
+2. Open the Appearance panel with **Window → Appearance** (**Shift+F6**). The panel lists **Layer** at the top.
+3. Choose an effect from the **Effect** menu, such as **Effect → Stylize → Feather…**, or set an opacity or a blend mode in the Transparency panel. The change goes onto the layer, and the target circle fills to show that the layer has an appearance of its own.
+4. To stop targeting the layer, select something else. Any other change to the selection ends the targeting.
+
+![The harbor-at-dusk poster with four coral and peach clouds over the violet sky. The Clouds layer is targeted in the Layers panel, with a filled target circle and a selection square, every cloud shows its selection outline, and the Appearance panel above the Layers panel lists Layer, Contents, Feather and Opacity: Default.](/assets/uploads/vectorcraft/organize-with-layers-and-symbols-target-layer.webp)
+
+You can also target a group or an object with its target circle. Shift-click a target circle to add that item to the selection, or to take it out when all of it is already selected. A Shift-click does not target anything.
+
+To move or copy an appearance from one row to another:
+
+- Drag a target circle onto the target circle of another row. That row gets the fills, strokes, effects, opacity and blend mode of the first row, and the first row's appearance is cleared.
+- Alt-drag (Option-drag on macOS) the target circle to copy the appearance instead. The first row keeps its appearance.
+- Drag a target circle onto **Delete Selection** at the bottom of the panel to clear that row's appearance. An object keeps one empty fill and stroke, a group keeps no fill or stroke of its own, and the opacity and blend mode are reset.
+
+Opacity masks stay where they are when you move or copy an appearance. For more on building an appearance, see [Apply effects and appearance](/apps/vectorcraft/apply-effects-and-appearance/).
+
+## Clip a whole layer
+
+A clipping layer shows its art only inside one shape, its clipping path. The steps below turn the top object of a layer into that shape.
+
+1. Put the shape you want to clip with at the top of the layer. It must be a path, a compound path or a text object.
+2. Click the layer's row to highlight it.
+3. Click **Make/Release Clipping Mask** at the bottom of the Layers panel, or choose **Make/Release Clipping Mask** from the panel menu. The top object becomes the clipping path: it loses its fill and stroke, moves to the bottom of the layer, and its name is underlined. The rest of the layer shows only inside it.
+4. To release the clipping mask, highlight the layer and click **Make/Release Clipping Mask** again. The layer stops clipping, and the clipping path stays in the layer without a fill or stroke.
+
+![A porthole view: a navy porthole frame with amber bolts on a teal hull, and inside the round window a dusk seascape with a violet sky, a coral sun, teal waves and a navy boat with an amber sail. The Layers panel shows the View layer open with Window, the underlined clipping path, at the bottom of the layer, and the tooltip Make/Release Clipping Mask shows over the button at the bottom of the panel.](/assets/uploads/vectorcraft/organize-with-layers-and-symbols-clip-layer.webp)
+
+The command acts on the one highlighted layer or group row. When no single layer or group row is highlighted, it acts on the one selected group, and otherwise on the current layer. Art you add to a clipping layer later is clipped too.
+
+When the top object is not a path, a compound path or a text object, VectorCraft shows "the top object must be a path, compound path or text object to use as a clipping mask" and does not change the layer. A layer with no objects shows "the layer has no objects to clip by".
+
+To clip selected objects with a shape instead of a whole layer, see [Clip art with a clipping mask](/apps/vectorcraft/combine-and-cut-shapes/#clip-art-with-a-clipping-mask).
 
 ## Find a layer or object
 
@@ -92,6 +181,8 @@ The panel menu holds commands that work on whole layers. Most of them act on the
 - **Template** turns the highlighted layers into template layers, or back into ordinary layers.
 - **Hide Others**, **Outline Others** and **Lock Others** act on every top-level layer except the ones that hold the highlighted rows, or the current layer when no row is highlighted. When every other layer is already hidden, in outline or locked, the menu shows **Show All Layers**, **Preview All Layers** or **Unlock All Layers** in that item's place, and the command shows, previews or unlocks every layer.
 
+[Move, copy and merge layers](/apps/vectorcraft/rearrange-and-merge-layers/) gives the steps for merging, collecting, releasing, reversing and flattening layers. **Enter Isolation Mode** in the same menu is described in [Edit in isolation mode](/apps/vectorcraft/edit-in-isolation-mode/).
+
 :::caution
 **Flatten Artwork** deletes hidden layers and the art in them. Show any layer you want to keep before you flatten. Template layers are kept.
 :::
@@ -119,9 +210,11 @@ A symbol is art stored once in the document. Each copy of it on the canvas is an
 | **Replace Symbol** | Panel menu, or the **Replace** menu on the Control bar while instances are selected |
 | **Break Link to Symbol** | Symbols panel button or panel menu: turns the selected instances into plain art |
 | **Reset Symbol Instance** | Panel menu: removes the appearance changes made to the selected instances of a dynamic symbol |
+| **Reset Transformation** | Panel menu, or **Reset** on the Control bar while instances are selected: gives the selected instances their symbol's own size again, without rotation, shear or reflection. Each instance keeps the center of its bounding box in place. |
 | **Select All Instances** | Panel menu: selects every instance of the symbol chosen in the panel |
 | **Select All Unused** | Panel menu: selects the symbols that have no instances. **Delete Symbol** then deletes all of them after one question. |
-| **Thumbnail View**, **List View** | Panel menu: shows the symbols as thumbnails or as a list |
+| **Sort by Name** | Panel menu: puts the symbols in alphabetical order. See [Sort and view symbols](#sort-and-view-symbols). |
+| **Thumbnail View**, **Small List View**, **Large List View** | Panel menu: shows the symbols as thumbnails or as a list. See [Sort and view symbols](#sort-and-view-symbols). |
 
 ## Set symbol options
 
@@ -152,14 +245,51 @@ To move the 9-slice guides by hand, open the symbol in symbol editing mode. The 
 To change one instance without changing the others, select it and click **Break Link to Symbol**. The instance becomes ordinary art that you can edit on its own.
 :::
 
+### Change a part of one instance
+
+In an instance of a dynamic symbol, you can change the look of one part of the art for that instance only, and the instance stays linked to the symbol. The symbol's **Symbol Type** must be **Dynamic Symbol**.
+
+1. Select the Direct Selection Tool and click a path, compound path or type object inside the instance. VectorCraft outlines that part. To select the whole instance instead, hold Alt (Option on macOS) or Shift while you click.
+2. Change the part's fill or stroke to a solid color, a gradient or a pattern, or set its opacity and blend mode in the Transparency panel. You can also click another object with the Eyedropper Tool to copy its fill and stroke onto the part.
+3. To change another part, click it and repeat step 2. Each change is one undo step.
+
+Only the fill, stroke, opacity and blend mode of a path, compound path or type part can change this way. When you edit the symbol later, the instance keeps each change whose part is still in the symbol's art. To remove the changes, select the instance and choose **Reset Symbol Instance** from the Symbols panel menu.
+
+## Sort and view symbols
+
+The Symbols panel menu sets the order of the document's symbols and how the panel shows them.
+
+| Command | What it does |
+|---|---|
+| **Sort by Name** | Puts the symbols in alphabetical order, ignoring upper and lower case, as one undo step. It needs at least two symbols. When the symbols are already in order, nothing changes and no undo step is added. |
+| **Thumbnail View** | Shows each symbol as a thumbnail. This is the default view. |
+| **Small List View** | Shows each symbol in a row with a small thumbnail and its name. |
+| **Large List View** | Shows each symbol in a taller row with a larger thumbnail and its name. |
+
+The menu shows a check mark next to the current view. In every view, click a symbol to make it the current symbol, and double-click it to edit it.
+
 ## Load and save symbol libraries
 
-A symbol library is a set of symbols that you can add to any document. VectorCraft includes the **Basic Shapes** library, and you can save your own.
+A symbol library is a set of symbols that you can add to any document. VectorCraft includes five libraries, and you can save your own.
+
+| Library | Symbols |
+|---|---|
+| **Basic Shapes** | Filled shapes with an outline: Circle, Square, Rounded Square, Triangle, Diamond, Hexagon, Star, Burst and Arrow |
+| **UI Frames** | **Panel**, **Button** and **Bar** for interface mock-ups. Each one has 9-slice guides turned on, so an instance keeps the size of its rounded corners when you scale it wider or taller. When you make an instance smaller than its two corners on one axis, the corners shrink as well. |
+| **Map Markers** | Pin, Flag, Crosshair and Checkpoint |
+| **Inventory Icons** | Sword, Shield, Potion, Key and Gem |
+| **Skill Icons** | Attack, Defend, Heal, Buff and Ult |
 
 To use a library:
 
-1. Choose **Window → Symbol Libraries**, then **Basic Shapes** or one of your libraries under **User Defined**. To use the symbols of another VectorCraft document, choose **Other Library…** and pick the file. You can also open a library with **Open Symbol Library** in the Symbols panel menu. The library opens in a panel of its own.
-2. Click a symbol in the library panel to add it to the document's Symbols panel. Or drag the symbol onto the canvas to add it and place an instance where you drop it.
+1. Choose **Window → Symbol Libraries**, then a built-in library such as **UI Frames**, or one of your libraries under **User Defined**. To use the symbols of another VectorCraft document, choose **Other Library…** and pick the file. You can also open a library with **Open Symbol Library** in the Symbols panel menu. The library opens in a panel of its own.
+2. Click a symbol in the library panel to add it to the document's Symbols panel. Or drag the symbol onto the canvas to add it and place an instance where you drop it. A symbol the document already has is not added again, and a symbol whose name another symbol already uses gets a number, such as **Star 2**.
+
+![Two phone screen mock-ups on a night indigo artboard, built from UI Frames symbols: teal, coral and lavender buttons of different widths, a purple top bar, dark tab bars with purple outlines, and a purple dialog card. The card is being dragged wider by its right handle with a W: 226.00 pt readout and keeps its rounded corners. The Symbols panel, docked above the Properties panel, is in Large List View and lists Panel, Button and Bar](/assets/uploads/vectorcraft/symbols-ui-frames.webp)
+
+:::tip
+The symbols in the built-in libraries are static. To give each instance its own colors, as the buttons above have, choose **Symbol Options…** for the symbol, set **Symbol Type** to **Dynamic Symbol**, and change each instance's parts as [Change a part of one instance](#change-a-part-of-one-instance) describes.
+:::
 
 To save the document's symbols as a library:
 
@@ -207,6 +337,7 @@ While a symbolism tool is active, press **[** or **]** to make the brush smaller
 |---|---|---|
 | Layers panel | F7 | F7 |
 | Create a new layer | Ctrl+L | Cmd+L |
+| Appearance panel | Shift+F6 | Shift+F6 |
 | Symbols panel | Ctrl+Shift+F11 | Cmd+Shift+F11 |
 | New symbol from the selection | F8 | F8 |
 | Place a file | Ctrl+Shift+P | Cmd+Shift+P |
@@ -220,10 +351,16 @@ While a symbolism tool is active, press **[** or **]** to make the brush smaller
 ## Related
 
 - [Arrange, group and align](/apps/vectorcraft/arrange-group-and-align/)
+- [Move, copy and merge layers](/apps/vectorcraft/rearrange-and-merge-layers/)
+- [Align anchor points and guides](/apps/vectorcraft/align-anchor-points-and-guides/)
+- [Edit in isolation mode](/apps/vectorcraft/edit-in-isolation-mode/)
 - [Select artwork](/apps/vectorcraft/select-artwork/)
 - [Draw and transform shapes](/apps/vectorcraft/draw-and-transform-shapes/)
 - [Combine and cut shapes](/apps/vectorcraft/combine-and-cut-shapes/)
+- [Set up a document and artboards](/apps/vectorcraft/set-up-documents-and-artboards/)
 - [Apply effects and appearance](/apps/vectorcraft/apply-effects-and-appearance/)
+- [Paint with brushes and variable widths](/apps/vectorcraft/paint-with-brushes/)
+- [Make 3D artwork](/apps/vectorcraft/make-3d-artwork/)
 - [Trace an image](/apps/vectorcraft/trace-an-image/)
 - [Export for screens and the web](/apps/vectorcraft/export-for-screens-and-the-web/)
 - [Print your artwork](/apps/vectorcraft/print-your-artwork/)

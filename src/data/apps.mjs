@@ -3,14 +3,14 @@ export const apps = [
   ['vectorcraft', 'VectorCraft'], ['filmcraft', 'FilmCraft'], ['lightcraft', 'LightCraft'],
   ['pdfcraft', 'PdfCraft'], ['effectcraft', 'EffectCraft'], ['anicraft', 'AniCraft'], ['designcraft', 'DesignCraft'],
   ['figcraft', 'FigCraft'], ['texturecraft', 'TextureCraft'], ['materialcraft', 'MaterialCraft'],
-  ['soundcraft', 'SoundCraft'], ['wordcraft', 'WordCraft'], ['deckcraft', 'DeckCraft'],
+  ['stencilcraft', 'StencilCraft'], ['soundcraft', 'SoundCraft'], ['wordcraft', 'WordCraft'], ['deckcraft', 'DeckCraft'],
   ['cadcraft', 'CADCraft'], ['gridcraft', 'GridCraft'], ['craft-anything', 'Craft Anything'],
 ];
 
 // The home page's app categories, in its order; the sidebar groups the official apps by them.
 export const appCategories = [
   ['AI and generative media', ['artcraft-studio']],
-  ['Graphics and design', ['photocraft', 'vectorcraft', 'lightcraft', 'designcraft', 'figcraft', 'texturecraft', 'materialcraft']],
+  ['Graphics and design', ['photocraft', 'vectorcraft', 'lightcraft', 'designcraft', 'figcraft', 'texturecraft', 'materialcraft', 'stencilcraft']],
   ['Video and effects', ['filmcraft', 'effectcraft', 'anicraft']],
   ['Audio', ['soundcraft']],
   ['CAD and drafting', ['cadcraft']],
@@ -26,6 +26,10 @@ export const thirdPartyApps = [
 ];
 
 export const allApps = [...apps, ...thirdPartyApps];
+
+// Guides that cover every app. Their pages live in src/content/docs/apps/<slug>/ like an app's, so the
+// sidebar, the editor and its commit rules treat them the same way.
+export const sharedGuides = [['connect-ai', 'Connect an AI assistant', 'svg']];
 // The pages every app has, in sidebar order. The sidebar uses this order for a page that has no
 // sidebar.order of its own (src/lib/appSidebar.mjs).
 export const guides = [

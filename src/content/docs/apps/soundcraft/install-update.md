@@ -52,6 +52,8 @@ For updates through your package manager, you can also add the [ArtCraft Linux r
 
 ### FreeBSD
 
+FreeBSD 15.1 or later is required. FreeBSD 14.x is not supported.
+
 Download `soundcraft-<ver>-freebsd-x86_64.tar.gz` (or `freebsd-aarch64`) and unpack it. Recording isn't supported on FreeBSD yet.
 
 ### In a browser

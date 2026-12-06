@@ -3,6 +3,11 @@ title: Cut, join and refine paths
 description: Erase, cut, join and sketch paths with the Eraser, Join, cutting and Shaper tools, then refine anchor points, corners, crossings and dashes with the path plug-ins.
 sidebar:
   order: 12.6
+type: guide
+category: Draw and edit
+subcategory: Paths
+cover: /assets/uploads/vectorcraft/eraser-tool.webp
+summary: Erase, cut and join paths, then clean up anchor points and corners.
 parent: workflows
 ---
 
@@ -251,5 +256,7 @@ While the tool is active, a Contour bar above the selection shows the distance, 
 - [Workflows](/apps/vectorcraft/workflows/)
 - [Draw and edit paths](/apps/vectorcraft/draw-and-edit-paths/)
 - [Combine and cut shapes](/apps/vectorcraft/combine-and-cut-shapes/)
+- [Sketch and ink a drawing](/apps/vectorcraft/sketch-and-ink-a-drawing/)
+- [Expand objects into paths](/apps/vectorcraft/expand-objects-into-paths/)
 - [Built-in plug-ins](/apps/vectorcraft/built-in-plug-ins/)
 - [Customize the workspace](/apps/vectorcraft/customize-the-workspace/)

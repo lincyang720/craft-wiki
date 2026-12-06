@@ -3,6 +3,11 @@ title: Manage color and proof for print
 description: Choose color settings and profiles, soft-proof colors on screen, check overprints and ink plates, use spot colors, flatten transparency and add trim marks before a print job.
 sidebar:
   order: 22.5
+type: guide
+category: Print and color management
+subcategory: Color management
+cover: /assets/uploads/vectorcraft/color-settings-intent.webp
+summary: Choose color settings, soft-proof on screen and check separations before printing.
 parent: workflows
 ---
 
@@ -217,7 +222,7 @@ Trim marks show the printer where to cut the page.
 
 VectorCraft draws one group of marks for each artboard, or one group around the selection, and you can undo them in one step. The marks are 0.3 pt lines in the [Registration] color, which prints on every plate. Roman marks start 9 pt from the edge and are 18 pt long.
 
-![The top-left corner of the harbor festival poster at 400% zoom with the trim mark group selected. A horizontal and a vertical 0.3 pt mark sit outside the artboard corner, set off from its edges, and the Properties panel shows the group with a 0.3 pt stroke](/assets/uploads/vectorcraft/trim-marks-corner.webp)
+![The top-left corner of the harbor festival poster at 800% zoom with the trim mark group selected. A horizontal and a vertical mark sit in the pasteboard outside the artboard corner, set off from its edges, and the Properties panel shows the group with a 0.3 pt stroke](/assets/uploads/vectorcraft/trim-marks-corner.webp)
 
 To draw Japanese marks instead, turn on **Use Japanese Crop Marks** in **Edit → Preferences… → General** (**Ctrl+K**) on Windows and Linux, and in **VectorCraft → Settings → General…** (**Cmd+K**) on macOS. Japanese marks add double lines at the trim and bleed edges, and center marks.
 
@@ -230,6 +235,9 @@ Trim marks from **Object → Create Trim Marks** are part of the artwork. To add
 ## Related
 
 - [Print your artwork](/apps/vectorcraft/print-your-artwork/)
+- [Print color separations](/apps/vectorcraft/print-color-separations/)
+- [Prepare artwork for CMYK printing](/apps/vectorcraft/prepare-artwork-for-cmyk-print/)
+- [Trap colors where inks meet](/apps/vectorcraft/trap-colors-between-inks/)
 - [Fill, stroke and color](/apps/vectorcraft/fill-stroke-and-color/)
 - [Set up a document and artboards](/apps/vectorcraft/set-up-documents-and-artboards/)
 - [Open and save files](/apps/vectorcraft/open-and-save-files/)

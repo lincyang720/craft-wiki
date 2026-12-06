@@ -2,7 +2,12 @@
 title: Draw and transform shapes
 description: Draw rectangles, ellipses, polygons, stars, lines, arcs, spirals, grids and flares, round their corners, and move, copy, rotate, scale, reflect, shear and repeat transforms.
 sidebar:
-  order: 11
+  order: 11.7
+type: guide
+category: Select and transform
+subcategory: Transforming
+cover: /assets/uploads/vectorcraft/shape-tools.webp
+summary: Draw shapes, round their corners, and move, rotate, scale and reflect them.
 parent: workflows
 ---
 
@@ -221,6 +226,8 @@ Press **V** for the Selection tool.
 - Ctrl-click (Cmd-click on macOS) an object to select the object behind it.
 - Double-click a group or an object to enter isolation mode, where you edit it without touching the rest of the artwork. To leave, right-click the canvas and choose **Exit Isolation Mode**.
 
+[Select and move objects](/apps/vectorcraft/select-and-move-objects/) covers the marquee rules, selecting objects behind others and the bounding box in more detail.
+
 ## Move and copy
 
 1. Drag a selected object to move it. Hold **Shift** while dragging to constrain the direction of the move.
@@ -229,6 +236,8 @@ Press **V** for the Selection tool.
    - **Shift+Arrow** moves the selection 10 times as far.
    - **Alt+Arrow** (**Option+Arrow** on macOS) moves a copy.
 4. To move by an exact distance, press **Enter** with the Selection tool active, or choose **Object → Transform → Move…**. Type the distances and click **OK**. Select **Copy (make a transformed copy)** first to move a copy instead. The **Move** dialog opens with the distance of your last move, so pressing **Enter** twice repeats a move at the same spacing.
+
+[Select and move objects](/apps/vectorcraft/select-and-move-objects/) has more on dragging with distance guides, nudging with the arrow keys, the **Move** dialog and evenly spaced copies.
 
 ### Copy and paste
 
@@ -239,20 +248,25 @@ The **Edit** menu holds the clipboard commands:
 | **Cut** | Ctrl+X | Cmd+X | Removes the selection and puts it on the clipboard |
 | **Copy** | Ctrl+C | Cmd+C | Puts a copy of the selection on the clipboard |
 | **Paste** | Ctrl+V | Cmd+V | Pastes the objects in the middle of the window |
-| **Paste in Front** | Ctrl+F | Cmd+F | Pastes the objects where they were copied, just above the top selected object, or at the top of the current layer when nothing is selected |
-| **Paste in Back** | Ctrl+B | Cmd+B | Pastes the objects where they were copied, just below the bottom selected object, or at the bottom of the current layer when nothing is selected |
-| **Paste in Place** | Ctrl+Shift+V | Cmd+Shift+V | Pastes the objects where they were copied |
+| **Paste in Front** | Ctrl+F | Cmd+F | Pastes the objects on the active artboard, at the place they had on the artboard you copied them from, just above the top selected object, or at the top of the current layer when nothing is selected |
+| **Paste in Back** | Ctrl+B | Cmd+B | Pastes the objects on the active artboard, at the place they had on the artboard you copied them from, just below the bottom selected object, or at the bottom of the current layer when nothing is selected |
+| **Paste in Place** | Ctrl+Shift+V | Cmd+Shift+V | Pastes the objects on the active artboard, at the place they had on the artboard you copied them from |
 | **Paste on All Artboards** | Ctrl+Alt+Shift+V | Cmd+Option+Shift+V | Pastes a copy on every artboard, at the same position relative to each artboard |
 | **Paste without Formatting** | Ctrl+Alt+V | Cmd+Option+V | Pastes as **Paste** does, and pasted text takes the default character style |
 | **Clear** | Delete | Delete | Deletes the selection without putting it on the clipboard |
 
-The [Clipboard Handling](/apps/vectorcraft/preferences/#clipboard-handling) preferences set the formats VectorCraft copies and how pasted text keeps its formatting. The **Paste Offset** preference on the [General](/apps/vectorcraft/preferences/#general) page sets how far pasted and duplicated objects are offset.
+For example, art you copy from the top-left corner of artboard 1 and paste while artboard 2 is active goes to the top-left corner of artboard 2. Art you copied from outside every artboard keeps its place.
+
+To paste on some artboards but not all of them, first select the art with the **Selection** tool and copy it. Copy the art before you pick the Artboard tool, because with the Artboard tool **Edit → Copy** copies the selected artboards. Then pick the Artboard tool, click the first artboard and Shift-click the others. You can also select the artboards in the Artboards panel: click the first one, then Shift-click or Ctrl-click (Cmd-click on macOS) the others, and VectorCraft switches to the Artboard tool. **Paste in Place**, **Paste in Front** and **Paste in Back** then put a copy on each selected artboard, where the art was on the artboard you copied it from. **Edit → Undo** removes all of the copies in one step. Art you copied from outside every artboard keeps its place on the first selected artboard and the same offset on the others. [Manage artboards](/apps/vectorcraft/manage-artboards/#put-a-copy-of-art-on-several-artboards) has the steps.
+
+The [Clipboard Handling](/apps/vectorcraft/preferences/#clipboard-handling) preferences set the formats VectorCraft copies and how pasted text keeps its formatting. The **Paste Offset** preference on the [General](/apps/vectorcraft/preferences/#general) page sets how far pasted and duplicated objects are offset. [Copy and paste between apps](/apps/vectorcraft/copy-and-paste-between-apps/) covers pasting art, pictures, text and spreadsheet tables from other apps, and what other apps receive when you copy.
 
 ## Set position and size in the Transform panel
 
 1. Select the objects and choose **Window → Transform** (**Shift+F8**).
 2. Click a point of the reference point locator. **X** and **Y** show the position of that point of the selection, and the transforms in the panel turn or flip the selection about it.
 3. Type a value in a field and press **Enter**. Press **Alt+Enter** (**Option+Return** on macOS) to apply the value to a copy instead. Press **Ctrl+Enter** (**Cmd+Return** on macOS) in **W** or **H** to scale the other side in proportion.
+4. Press **Tab** to move to the next field and **Shift+Tab** to move back, one press for each field. The position and size fields run **X**, **W**, **Y**, **H**, and the **Constrain Width and Height Proportions** link comes after the fields.
 
 ![The Rolling Hills scene: violet and teal hills drawn from closed arcs under a violet-to-coral sky, with the sun selected between the two front hills and its bounding box showing. The Transform panel, docked in its own group below the Properties, Layers and Libraries tabs, shows the sun at X 690 pt, Y 560 pt, W 170 pt and H 170 pt with Rotate and Shear at 0°, Ellipse Properties with Pie Start Angle 0° and Pie End Angle 360°, and Scale Corners and Scale Strokes & Effects cleared](/assets/uploads/vectorcraft/transform-panel.webp)
 
@@ -276,9 +290,11 @@ The panel menu holds these commands:
 - **Transform Object Only**, **Transform Pattern Only** and **Transform Both** choose whether the panel transforms the objects, their pattern fills and strokes, or both. Until you choose one, the panel follows the **Transform Pattern Tiles** preference: Transform Both when it is on, Transform Object Only when it is off.
 - **Use Registration Point for Symbol** makes **X** and **Y** of a selected symbol instance show its registration point. Off by default.
 
+[Transform strokes, corners and patterns](/apps/vectorcraft/transform-strokes-corners-and-patterns/) explains **Scale Strokes & Effects**, **Scale Corners** and the pattern commands in the panel menu.
+
 ## Rotate, reflect, scale and shear
 
-The Rotate, Reflect, Scale and Shear tools transform the selection about a reference point. The point starts at the center of the selection.
+The Rotate, Reflect, Scale and Shear tools transform the selection about a reference point. The point starts at the center of the selection. [Rotate, reflect, scale and shear objects](/apps/vectorcraft/rotate-reflect-scale-and-shear-objects/) has worked examples for these tools: rotating about a point, making a mirrored copy, scaling by an exact amount and shearing a shadow.
 
 1. Select the objects and pick a transform tool.
 2. Click on the canvas to move the reference point, for example onto a corner. When Smart Guides or **Snap to Point** is on, a clicked point snaps to the nearest anchor or center.
@@ -291,7 +307,7 @@ The **Shear Tool** and the **Reshape Tool** are in the Scale tool's group.
 - With the Shear tool, the direction you drag chooses the axis: a mostly horizontal drag shears horizontally, and a mostly vertical drag shears vertically. Hold **Shift** to keep the drag on that axis and keep the height (horizontal shear) or width (vertical shear) of the selection.
 - With the Reshape tool, drag a point on a selected path. VectorCraft adds an anchor point there when the path has none, and the path around the point moves smoothly with it.
 
-The **Free Transform Tool** (E) shows the bounding box. Drag a handle to scale, drag outside a corner to rotate, and drag inside the box to move.
+The **Free Transform Tool** (E) shows the bounding box. Drag a handle to scale, drag outside a corner to rotate, and drag inside the box to move. [Distort with the Free Transform tool](/apps/vectorcraft/distort-with-the-free-transform-tool/) describes the tool's widget and its **Perspective Distort** and **Free Distort** modes, in which you drag the corners of the selection.
 
 **Object → Transform** holds the same transforms as dialogs: **Transform Again**, **Move…**, **Rotate…**, **Reflect…**, **Scale…**, **Shear…**, **Transform Each…** and **Reset Bounding Box**. **Transform Each…** transforms every selected object about the reference point of its own bounding box. The same submenu appears when you right-click the canvas with objects selected.
 
@@ -370,12 +386,18 @@ Transform Again repeats the last transform on whatever is selected now. If you c
 
 - [Workflows](/apps/vectorcraft/workflows/)
 - [Set up a document and artboards](/apps/vectorcraft/set-up-documents-and-artboards/)
+- [Manage artboards](/apps/vectorcraft/manage-artboards/)
 - [Draw and edit paths](/apps/vectorcraft/draw-and-edit-paths/)
 - [Reshape with the warp tools](/apps/vectorcraft/reshape-with-warp-tools/)
 - [Fill, stroke and color](/apps/vectorcraft/fill-stroke-and-color/)
 - [Arrange, group and align](/apps/vectorcraft/arrange-group-and-align/)
 - [Draw in perspective](/apps/vectorcraft/draw-in-perspective/)
 - [Select artwork](/apps/vectorcraft/select-artwork/)
+- [Select and move objects](/apps/vectorcraft/select-and-move-objects/)
+- [Rotate, reflect, scale and shear objects](/apps/vectorcraft/rotate-reflect-scale-and-shear-objects/)
+- [Distort with the Free Transform tool](/apps/vectorcraft/distort-with-the-free-transform-tool/)
+- [Transform strokes, corners and patterns](/apps/vectorcraft/transform-strokes-corners-and-patterns/)
+- [Copy and paste between apps](/apps/vectorcraft/copy-and-paste-between-apps/)
 - [Make patterns, blends and repeats](/apps/vectorcraft/make-patterns-blends-and-repeats/)
 - [Organize with layers and symbols](/apps/vectorcraft/organize-with-layers-and-symbols/)
 - [Preferences](/apps/vectorcraft/preferences/)

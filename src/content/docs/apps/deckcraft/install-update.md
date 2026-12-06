@@ -48,6 +48,8 @@ The builds need glibc 2.35 or newer, as in Ubuntu 22.04 and later. If you instal
 
 ### FreeBSD
 
+FreeBSD 15.1 or later is required. FreeBSD 14.x is not supported.
+
 Download `deckcraft-<ver>-freebsd-x86_64.tar.gz` (or `freebsd-aarch64`) and unpack it.
 
 ### In a browser

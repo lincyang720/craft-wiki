@@ -34,7 +34,7 @@ FigCraft works offline. There's no account and no telemetry. Your files only lea
 
 ## What you need
 
-- Windows (64-bit, ARM or 32-bit), macOS (Apple silicon or Intel), Linux, or FreeBSD.
+- Windows (64-bit, ARM or 32-bit), macOS (Apple silicon or Intel), Linux, or FreeBSD 15.1 or later.
 - Or a modern web browser, for the web version.
 
 ## Guides

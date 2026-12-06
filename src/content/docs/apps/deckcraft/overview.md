@@ -31,7 +31,7 @@ DeckCraft can't open old binary PowerPoint files (.ppt, .pot and .pps), OpenDocu
 
 ## What you need
 
-- Windows (64-bit, ARM or 32-bit), macOS (Apple silicon or Intel), Linux, or FreeBSD.
+- Windows (64-bit, ARM or 32-bit), macOS (Apple silicon or Intel), Linux, or FreeBSD 15.1 or later.
 - Or a modern web browser, for the web version.
 
 DeckCraft's menus and buttons are in English only for now. Slide text in other languages works.
